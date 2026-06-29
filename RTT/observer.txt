@@ -1,0 +1,29 @@
+@startuml
+interface Megfigyelo {
+    +void frissit()
+}
+
+interface Megfigyelt {
+    +void feliratkozas(Megfigyelo m)
+    +void leiratkozas(Megfigyelo m)
+    +void ertesites()
+}
+
+class KonkretMegfigyelt {
+    -List<Megfigyelo> megfigyelok
+    -String allapot
+    +void ertesites()
+    +String getAllapot()
+    +void setAllapot(String uj)
+}
+
+class KonkretMegfigyelo {
+    -KonkretMegfigyelt alany
+    +void frissit()
+}
+
+Megfigyelt <|.. KonkretMegfigyelt
+Megfigyelo <|.. KonkretMegfigyelo
+KonkretMegfigyelt o-right-> Megfigyelo : tárol
+KonkretMegfigyelo -left-> KonkretMegfigyelt : használ (Pull esetén)
+@enduml

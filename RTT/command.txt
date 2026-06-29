@@ -1,0 +1,24 @@
+@startuml
+interface Parancs {
+    +{abstract} void végrehajt()
+}
+
+class Parancs1 {
+    -Hívott hívott
+    -String param1, param2
+    +void végrehajt() { hívott.hívottMetodus(param1,param2); }
+}
+
+class Hívó {}
+class Feldolgozó {}
+
+class Hívott {
+    +hívottMetodus(String param1, String param2)
+}
+
+Hívó .left.> Parancs1 : <<create>> parancs
+Hívó ..> Feldolgozó : <<send>> parancs
+Feldolgozó .right.> Parancs : <<call>> parancs.végrehajt()
+Parancs1 .up.|> Parancs
+Parancs1 o--> Hívott : - hívott
+@enduml

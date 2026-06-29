@@ -1,0 +1,4 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<players>
+  <player username="user" email="user@email.com" password="pass" favorite="2" />
+</players>

@@ -1,0 +1,31 @@
+@startuml
+actor "Utazó" as User
+participant "Foglalási Portál" as Portal
+participant "Légitársaság API" as Airline
+participant "Hotel Rendszer" as Hotel
+participant "Bank" as Bank
+
+User -> Portal : Keresés indítása (Dátum, Helyszín)
+Portal -> Airline : Repülőjegyek lekérdezése valós időben
+Airline --> Portal : Elérhető járatok és árak listája
+Portal -> Hotel : Szállások lekérdezése adott városban
+Hotel --> Portal : Szabad szobák és árak listája
+Portal --> User : Találatok megjelenítése
+
+User -> Portal : Csomag kiválasztása és foglalás gomb
+Portal -> User : Fizetési adatok bekérése
+User -> Portal : Bankkártya adatok megadása
+
+Portal -> Bank : Tranzakció indítása (Összeg zárolása)
+Bank --> Portal : Sikeres terhelés visszaigazolása
+
+group Jegykiállítás és Rögzítés
+    Portal -> Airline : Repülőjegy véglegesítése (Utas adatok)
+    Airline --> Portal : Jegyvisszaigazolás (Ticket ID)
+    Portal -> Hotel : Szobafoglalás rögzítése
+    Hotel --> Portal : Foglalási kód (Booking Ref)
+end
+
+Portal -> Portal : Számla generálása
+Portal -> User : E-jegyek, voucher és számla küldése
+@enduml

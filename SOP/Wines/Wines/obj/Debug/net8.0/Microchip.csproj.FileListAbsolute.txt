@@ -1,0 +1,14 @@
+C:\Users\HM\source\repos\Microchip\Microchip\bin\Debug\net8.0\Microchip.exe
+C:\Users\HM\source\repos\Microchip\Microchip\bin\Debug\net8.0\Microchip.deps.json
+C:\Users\HM\source\repos\Microchip\Microchip\bin\Debug\net8.0\Microchip.runtimeconfig.json
+C:\Users\HM\source\repos\Microchip\Microchip\bin\Debug\net8.0\Microchip.dll
+C:\Users\HM\source\repos\Microchip\Microchip\bin\Debug\net8.0\Microchip.pdb
+C:\Users\HM\source\repos\Microchip\Microchip\obj\Debug\net8.0\Microchip.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\HM\source\repos\Microchip\Microchip\obj\Debug\net8.0\Microchip.AssemblyInfoInputs.cache
+C:\Users\HM\source\repos\Microchip\Microchip\obj\Debug\net8.0\Microchip.AssemblyInfo.cs
+C:\Users\HM\source\repos\Microchip\Microchip\obj\Debug\net8.0\Microchip.csproj.CoreCompileInputs.cache
+C:\Users\HM\source\repos\Microchip\Microchip\obj\Debug\net8.0\Microchip.dll
+C:\Users\HM\source\repos\Microchip\Microchip\obj\Debug\net8.0\refint\Microchip.dll
+C:\Users\HM\source\repos\Microchip\Microchip\obj\Debug\net8.0\Microchip.pdb
+C:\Users\HM\source\repos\Microchip\Microchip\obj\Debug\net8.0\Microchip.genruntimeconfig.cache
+C:\Users\HM\source\repos\Microchip\Microchip\obj\Debug\net8.0\ref\Microchip.dll

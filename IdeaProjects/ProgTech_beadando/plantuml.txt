@@ -1,0 +1,20 @@
+@startuml
+abstract class CharacterBase
+interface Character
+class Mage
+class Warrior
+
+Character <|-- CharacterBase
+CharacterBase <|-- Mage
+CharacterBase <|-- Warrior
+
+Character : +String getName()
+Character : +void useClassAbility()
+
+CharacterBase : +String name
+CharacterBase : +abstract void useClassAbility()
+
+Mage : +void useClassAbility()
+
+Warrior : +void useClassAbility()
+@enduml

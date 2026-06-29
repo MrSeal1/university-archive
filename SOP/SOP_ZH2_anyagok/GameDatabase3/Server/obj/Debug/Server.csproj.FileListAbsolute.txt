@@ -1,0 +1,7 @@
+C:\Users\HM\source\repos\GameDatabase3\Server\bin\Debug\Server.exe.config
+C:\Users\HM\source\repos\GameDatabase3\Server\bin\Debug\Server.exe
+C:\Users\HM\source\repos\GameDatabase3\Server\bin\Debug\Server.pdb
+C:\Users\HM\source\repos\GameDatabase3\Server\obj\Debug\Server.csproj.AssemblyReference.cache
+C:\Users\HM\source\repos\GameDatabase3\Server\obj\Debug\Server.csproj.CoreCompileInputs.cache
+C:\Users\HM\source\repos\GameDatabase3\Server\obj\Debug\Server.exe
+C:\Users\HM\source\repos\GameDatabase3\Server\obj\Debug\Server.pdb

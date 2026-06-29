@@ -1,0 +1,42 @@
+C:\Users\Marci\Downloads\Microchip (1)\Microchip\Microchip\bin\Debug\net8.0\Wines.exe
+C:\Users\Marci\Downloads\Microchip (1)\Microchip\Microchip\bin\Debug\net8.0\Wines.deps.json
+C:\Users\Marci\Downloads\Microchip (1)\Microchip\Microchip\bin\Debug\net8.0\Wines.runtimeconfig.json
+C:\Users\Marci\Downloads\Microchip (1)\Microchip\Microchip\bin\Debug\net8.0\Wines.dll
+C:\Users\Marci\Downloads\Microchip (1)\Microchip\Microchip\bin\Debug\net8.0\Wines.pdb
+C:\Users\Marci\Downloads\Microchip (1)\Microchip\Microchip\obj\Debug\net8.0\Wines.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Marci\Downloads\Microchip (1)\Microchip\Microchip\obj\Debug\net8.0\Wines.AssemblyInfoInputs.cache
+C:\Users\Marci\Downloads\Microchip (1)\Microchip\Microchip\obj\Debug\net8.0\Wines.AssemblyInfo.cs
+C:\Users\Marci\Downloads\Microchip (1)\Microchip\Microchip\obj\Debug\net8.0\Wines.csproj.CoreCompileInputs.cache
+C:\Users\Marci\Downloads\Microchip (1)\Microchip\Microchip\obj\Debug\net8.0\Wines.dll
+C:\Users\Marci\Downloads\Microchip (1)\Microchip\Microchip\obj\Debug\net8.0\refint\Wines.dll
+C:\Users\Marci\Downloads\Microchip (1)\Microchip\Microchip\obj\Debug\net8.0\Wines.pdb
+C:\Users\Marci\Downloads\Microchip (1)\Microchip\Microchip\obj\Debug\net8.0\Wines.genruntimeconfig.cache
+C:\Users\Marci\Downloads\Microchip (1)\Microchip\Microchip\obj\Debug\net8.0\ref\Wines.dll
+C:\Users\Marci\Downloads\Microchip (1)\Microchip\Wines\bin\Debug\net8.0\Wines.exe
+C:\Users\Marci\Downloads\Microchip (1)\Microchip\Wines\bin\Debug\net8.0\Wines.deps.json
+C:\Users\Marci\Downloads\Microchip (1)\Microchip\Wines\bin\Debug\net8.0\Wines.runtimeconfig.json
+C:\Users\Marci\Downloads\Microchip (1)\Microchip\Wines\bin\Debug\net8.0\Wines.dll
+C:\Users\Marci\Downloads\Microchip (1)\Microchip\Wines\bin\Debug\net8.0\Wines.pdb
+C:\Users\Marci\Downloads\Microchip (1)\Microchip\Wines\obj\Debug\net8.0\Wines.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Marci\Downloads\Microchip (1)\Microchip\Wines\obj\Debug\net8.0\Wines.AssemblyInfoInputs.cache
+C:\Users\Marci\Downloads\Microchip (1)\Microchip\Wines\obj\Debug\net8.0\Wines.AssemblyInfo.cs
+C:\Users\Marci\Downloads\Microchip (1)\Microchip\Wines\obj\Debug\net8.0\Wines.csproj.CoreCompileInputs.cache
+C:\Users\Marci\Downloads\Microchip (1)\Microchip\Wines\obj\Debug\net8.0\Wines.dll
+C:\Users\Marci\Downloads\Microchip (1)\Microchip\Wines\obj\Debug\net8.0\refint\Wines.dll
+C:\Users\Marci\Downloads\Microchip (1)\Microchip\Wines\obj\Debug\net8.0\Wines.pdb
+C:\Users\Marci\Downloads\Microchip (1)\Microchip\Wines\obj\Debug\net8.0\Wines.genruntimeconfig.cache
+C:\Users\Marci\Downloads\Microchip (1)\Microchip\Wines\obj\Debug\net8.0\ref\Wines.dll
+C:\Users\Bence\Desktop\Wines\Wines\bin\Debug\net8.0\Wines.exe
+C:\Users\Bence\Desktop\Wines\Wines\bin\Debug\net8.0\Wines.deps.json
+C:\Users\Bence\Desktop\Wines\Wines\bin\Debug\net8.0\Wines.runtimeconfig.json
+C:\Users\Bence\Desktop\Wines\Wines\bin\Debug\net8.0\Wines.dll
+C:\Users\Bence\Desktop\Wines\Wines\bin\Debug\net8.0\Wines.pdb
+C:\Users\Bence\Desktop\Wines\Wines\obj\Debug\net8.0\Wines.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Bence\Desktop\Wines\Wines\obj\Debug\net8.0\Wines.AssemblyInfoInputs.cache
+C:\Users\Bence\Desktop\Wines\Wines\obj\Debug\net8.0\Wines.AssemblyInfo.cs
+C:\Users\Bence\Desktop\Wines\Wines\obj\Debug\net8.0\Wines.csproj.CoreCompileInputs.cache
+C:\Users\Bence\Desktop\Wines\Wines\obj\Debug\net8.0\Wines.dll
+C:\Users\Bence\Desktop\Wines\Wines\obj\Debug\net8.0\refint\Wines.dll
+C:\Users\Bence\Desktop\Wines\Wines\obj\Debug\net8.0\Wines.pdb
+C:\Users\Bence\Desktop\Wines\Wines\obj\Debug\net8.0\Wines.genruntimeconfig.cache
+C:\Users\Bence\Desktop\Wines\Wines\obj\Debug\net8.0\ref\Wines.dll

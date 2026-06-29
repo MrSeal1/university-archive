@@ -1,0 +1,5 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<games>
+  <game id="1" name="League of Legends" pegi="12" />
+  <game id="2" name="Overwatch 2" pegi="12" />
+</games>

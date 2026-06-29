@@ -1,0 +1,35 @@
+@startuml
+interface Latogato {
+    +void latogat(ElemA e)
+    +void latogat(ElemB e)
+}
+
+interface Elem {
+    +void fogad(Latogato v)
+}
+
+class ElemA {
+    +void fogad(Latogato v) { v.latogat(this) }
+    +String muveletA()
+}
+
+class ElemB {
+    +void fogad(Latogato v) { v.latogat(this) }
+    +int muveletB()
+}
+
+class KonkretLatogato1 {
+    +void latogat(ElemA e)
+    +void latogat(ElemB e)
+}
+
+class KonkretLatogato2 {
+    +void latogat(ElemA e)
+    +void latogat(ElemB e)
+}
+
+Elem <|.. ElemA
+Elem <|.. ElemB
+Latogato <|.. KonkretLatogato1
+Latogato <|.. KonkretLatogato2
+@enduml

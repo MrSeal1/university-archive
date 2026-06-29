@@ -1,0 +1,20 @@
+@startuml
+interface IVanSzótár {
+    +String getSzótárAdat(String kulcs)
+}
+
+class SzóCserélő {
+    -Map<String, String> adat
+    -CsereStratégia strategia
+    +void cseréljMindent()
+    +String getSzótárAdat(String kulcs)
+}
+
+class CsereStratégia {
+    +void csereVégrehajtás(IVanSzótár forrás)
+}
+
+SzóCserélő .up.|> IVanSzótár
+SzóCserélő o-> CsereStratégia
+CsereStratégia .right.> IVanSzótár
+@enduml

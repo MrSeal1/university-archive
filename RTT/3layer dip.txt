@@ -1,0 +1,17 @@
+@startuml
+interface PolicyService {}
+interface MechanismService {}
+
+class PolicyLayer {}
+class MechanismLayer {}
+class UtilityLayer {}
+
+
+PolicyLayer ..> PolicyService : <<use>>
+
+MechanismLayer .up.|> PolicyService
+
+MechanismLayer ..> MechanismService : <<use>>
+
+UtilityLayer .up.|> MechanismService
+@enduml
